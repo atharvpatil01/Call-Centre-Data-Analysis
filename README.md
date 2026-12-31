@@ -5,7 +5,7 @@ This project focuses on analyzing call center operations and representative perf
 The primary objective is to help management understand operational efficiency, identify performance gaps, evaluate customer experience, and make data-driven business decisions.
 
 ## Dataset used
-- <img width="1577" height="797" alt="Dashboard" src="https://github.com/user-attachments/assets/3ba09d7b-1050-4014-b0c2-8772893503c9" />
+- https://github.com/atharvpatil01/Call-Centre/blob/main/Call%20Center%20Data.xlsm
 
 
 Industry: Call Center Operations
@@ -51,7 +51,8 @@ Key Attributes: Call ID, Representative, City, Caller Category, Call Date, Call 
 
 ## Dashboard
 
-<img width="1575" height="791" alt="Call Centre Dashboard" src="https://github.com/user-attachments/assets/9f910c6d-2303-4fd8-a895-98c9fba32ac0" />
+<img width="1577" height="797" alt="Dashboard" src="https://github.com/user-attachments/assets/da13898b-e7f9-4e9f-a5ce-a4acac9bef10" />
+
 
 
 ## Project Insight
